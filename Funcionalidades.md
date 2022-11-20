@@ -1,0 +1,22 @@
+Funcionalidades
+- Gerenciar livros
+  - Adicionar novo livro
+  - Editar livro
+  - Excluir livro
+  - Visualizar informações livro 
+  - Importar Dados Livros
+  - Exportar Dados Livros
+- Gerenciar Autores Livros
+  - Criar autor
+  - Excluir autor
+- Gerenciar Estante 
+  - Visualizar livros na estante
+  - Separar livros por estante
+  - Categorizar estantes
+- Gerenciar Emprestimos
+  - Emprestar Livro
+  - Visualizar Empréstimos
+    - Visualizar empréstimos por pessoa
+    - Visualizar empréstimos atuais
+    - Visualizar empréstimos antigos
+    - Visualizar empréstimos por que passaram do prazo
