@@ -24,6 +24,7 @@ E os estados da tela possíveis são:
 
 ## Buscar Livros
 Nesta tela o usuário poderá [buscar livros](./Funcionalidades#gerenciar-livros), com base no **nome do autor**, **nome do livro** e as **tags** que do livro, sendo o filtro por tag exclusivo. 
+E nela também será possível 
 Estados possíveis:
 - Nenhuma tag definida
 - Adicionando filtro tag
@@ -32,11 +33,21 @@ Estados possíveis:
 ## Editar Livro
 Nesta tela o usuário poderá [editar](./Funcionalidades#gerenciar-livros)  os dados do livro (disponível em [Modelos de Dados](./modelos-de_dados#livro))
 Estados possíveis:
-- Erro Nome já usado
-- Erro Nome vazio
-- Modificando Imagem
+- Erro nome já usado
+- Erro nome vazio
+- Modificando capa
 - Adicionando tag
 - Removendo tag
 
 ## Gerenciar Livro
-Nesta tela o usuário visualizara as informações do livro, e podera redireccionado para a tela de criar empréstimo já com as informações do livro, 
+Nesta tela o usuário visualizara as informações do livro e de quantos foram emprestado, e poderá:
+- [Excluir o Livro](./Funcionalidades#gerenciar-livros)
+- [Redireccionar para Empréstimo do livro](./Funcionalidades#Fazer-Empr%C3%A9stimo)
+- [Redireccionar para Editar Livro](./Funcionalidades#gerenciar-livros)
+
+## Exportação e Importação Livro
+A ser documentada
+
+
+## Fazer Empréstimo
+Nesta tela será possível adicionar uma pessoa ao empréstimo, definir o livro que será emprestado e sua data de devolução que vem uma data calculada por padrão.
