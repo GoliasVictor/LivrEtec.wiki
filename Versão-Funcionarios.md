@@ -69,9 +69,9 @@ Estados possíveis:
 ## Fechar Empréstimo
 Nesta tela o usuário poderá fechar o empréstimo de duas formas
 <dl>
-  <dt>**Empréstimo devolvido**</dt>
+  <dt>Empréstimo devolvido</dt>
   <dd>O funcionário apenas confirma a devolução do livro e o sistema registra</dd>
-  <dt>**Empréstimo não devolvido justificado**</dt>
+  <dt>Empréstimo não devolvido justificado</dt>
   <dd>Neste caso a pessoa afirma que não pode devolver o livro, porem informa uma justificativa valida, como ter sido roubada, então é registrado junto a justificativa que o livro foi perdido, ou não caso não haja justificativa ou simplismente a pessoa nunca mais apareça, é apenas registrado o fechamento sem devolução</dd>
   <dd></dd>
 </dl>
