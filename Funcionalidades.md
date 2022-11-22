@@ -39,7 +39,7 @@ As informações que necessitam ser salva dos livros são:
 ### Gerenciar Emprestimos
   Outra funcionalidade principal sera o gerenciamento dos empréstimo, 
 #### Fazer Empréstimo 
-  O aluno ou professor vai até a biblioteca, escolhe o livro que deseja, solicita para o funcionário da biblioteca e ele então registra o livro, a pessoa e quando deve ser devolvido. E o sistema registra isto.
+  O aluno ou professor vai até a biblioteca, escolhe o livro que deseja, solicita para o funcionário da biblioteca e ele então registra o livro, a pessoa e quando deve ser devolvido, que por padrão será alguns dias apos a data de registro, e esse tempo está definido nas configurações. E o sistema registra isto.
  No momento do registro deve ser possível ver o histórico de empréstimo daquela pessoa que está pegando emprestado o livro.
 #### Fechar empréstimo
  Há dois casos de fechamento de empréstimo
