@@ -3,8 +3,8 @@ As telas estão disponíveis em https://www.figma.com/community/file/11760312997
 - [Entrar](#entrar)
 - [Novo Livro](#Novo-Livro)
 - [Buscar Livros](#Buscar-Livros)
-- [Editar Livro](#Editar-Livro)
 - [Gerenciar Livro](#Gerenciar-Livro)
+- [Editar Livro](#Editar-Livro)
 - [Exportação e Importação Livro](#Exportação-e-Importação-Livro)
 - [Fazer Empréstimo](#Fazer-Empréstimo)
 - [Fechar Empréstimo](#Fechar-Empréstimo)
@@ -34,15 +34,6 @@ Estados possíveis:
 - Adicionando filtro tag
 - Remover tag
 
-## Editar Livro
-Nesta tela o usuário poderá [editar](./Funcionalidades#gerenciar-livros)  os dados do livro (disponível em [Modelos de Dados](./modelos-de_dados#livro))
-Estados possíveis:
-- Erro nome já usado
-- Erro nome vazio
-- Modificando capa
-- Adicionando tag
-- Removendo tag
-
 ## Gerenciar Livro
 Nesta tela o usuário visualizara as informações do livro e de quantos foram emprestado, e poderá:
 - [Excluir o Livro](./Funcionalidades#gerenciar-livros)
@@ -53,6 +44,15 @@ Estados possíveis:
 - Nenhum Exemplar Disponível
 - Nenhum Livro no acervo
 - Indisponível para fazer emprestimo
+
+## Editar Livro
+Nesta tela o usuário poderá [editar](./Funcionalidades#gerenciar-livros)  os dados do livro (disponível em [Modelos de Dados](./modelos-de_dados#livro))
+Estados possíveis:
+- Erro nome já usado
+- Erro nome vazio
+- Modificando capa
+- Adicionando tag
+- Removendo tag
 
 ## Exportação e Importação Livro
 A ser documentada
