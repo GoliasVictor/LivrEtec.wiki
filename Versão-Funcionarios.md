@@ -1,4 +1,6 @@
 # Telas
+
+
 As telas estão disponíveis em https://www.figma.com/community/file/1176031299741420547
 - [Entrar](#entrar)
 - [Novo Livro](#Novo-Livro)
@@ -11,7 +13,11 @@ As telas estão disponíveis em https://www.figma.com/community/file/11760312997
 - [Gerenciar Empréstimo](#Visualizar-Empréstimo)
 - [Configurações](#Configurações)
 
-Agora  descrição de cada uma das telas, elas estão organizadas em, funcionalidade da tela, ações possíveis e estados possíveis. 
+Agora  descrição de cada uma das telas, elas estão organizadas em, funcionalidade da tela, ações possíveis e estados possíveis.
+
+## Navegação
+A navegação
+ 
 ## Entrar
 Nesta tela o usuário ira inserir seu login e senha, e caso ambos estejam certos ele terá acesso as outras telas.
 
