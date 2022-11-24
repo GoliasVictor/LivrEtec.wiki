@@ -28,12 +28,8 @@ E os estados da tela possíveis são:
 
 ## Buscar Livros
 Nesta tela o usuário poderá [buscar livros](./Funcionalidades#gerenciar-livros), com base no **nome do autor**, **nome do livro** e as **tags** que do livro, sendo o filtro por tag exclusivo. 
-E nela também será possível 
-Estados possíveis:
-- Nenhuma tag definida
-- Adicionando filtro tag
-- Remover tag
 
+- Nenhuma tag definida 
 ## Gerenciar Livro
 Nesta tela o usuário visualizara as informações do livro e de quantos foram emprestado, e poderá:
 - [Excluir o Livro](./Funcionalidades#gerenciar-livros)
@@ -68,12 +64,39 @@ Estados possíveis:
 - Pessoa já com empréstimo  
 
 ## Fechar Empréstimo
-Nesta tela o usuário poderá fechar o empréstimo de duas formas
+Nesta tela o usuário poderá [fechar o empréstimo](https://github.com/GoliasVictor/LivrEtec/wiki/Funcionalidades#fechar-empr%C3%A9stimo) de duas formas
 <dl>
   <dt>Empréstimo devolvido</dt>
   <dd>O funcionário apenas confirma a devolução do livro e o sistema registra</dd>
   <dt>Empréstimo não devolvido justificado</dt>
   <dd>Neste caso a pessoa afirma que não pode devolver o livro, porem informa uma justificativa valida, como ter sido roubada, então é registrado junto a justificativa que o livro foi perdido, ou não caso não haja justificativa ou simplismente a pessoa nunca mais apareça, é apenas registrado o fechamento sem devolução</dd>
-  <dd></dd>
 </dl>
-em todos os casos o funcionário pode adicionar um comentário sobre o fechamento do imprestimo.
+em todos os casos o funcionário pode adicionar um comentário sobre o fechamento do empréstimo.
+
+Estados possíveis:
+- Livro perdido
+  - Justificado / Não Justificado
+  - Justificativa perdoada
+
+## Visualizar Todos Empréstimos
+Nesta tela o usuário o usuário poderá [ver informações básicas dos empréstimos](https://github.com/GoliasVictor/LivrEtec/wiki/Funcionalidades#visualizar-empr%C3%A9stimos) dos empréstimos, e podendo filtrá-los por 
+- Data empréstimo
+- Data fechamento
+- Livro 
+- Pessoa 
+- Estado(Aberto/Fechado)
+
+Os estados possíveis de cada um dos empréstimos são
+<dl>
+  <dt>Em aguardo</dt>
+  <dd><li>Fim do prazo</li></dd>
+  <dt>Atrasado</dt> 
+  <dd><li>Quanto tempo atrasado</li></dd>
+  <dt>Fechado</dt>
+  <dd>
+    <li>data fechamento</li>
+    <li>Houve Perda e se foi perdoada</li>   
+  </dd>
+</dl>
+
+ 
