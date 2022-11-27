@@ -45,6 +45,6 @@
 ## Permissão
 - Nome
 - Descrição  
-- Permissões Dependentes
+- Permissões Dependente
  
  
