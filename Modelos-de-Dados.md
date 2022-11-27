@@ -36,5 +36,15 @@
 - Nome
 - Login
 - Senha
+- Cargo
 
+## Cargo
+- Nome
+- Permissões
 
+## Permissão
+- Nome
+- Descrição  
+- Permissões Dependentes
+ 
+ 
