@@ -1,6 +1,5 @@
 ## Funcionalidades
-- [Gerenciar livros](#gerenciar-livros)
-  - [CRUD Livro](#gerenciar-livros)
+- [Gerenciar livros](#gerenciar-livros) 
   - [Importar Dados Livros](#importar-dados-livros)
   - [Exportar Dados Livros](#exportar-dados-livros)
   - [Gerenciar Autores Livros](#gerenciar-autores-livros) 
@@ -15,19 +14,18 @@
     - [Fechar empréstimo com perda](#Fechar-Empréstimo) 
   - [Excluir Empréstimo](#Excluir-Empréstimo)
   - [Visualizar Empréstimos](#Visualizar-Empréstimos)
-- [Gerenciar pessoas](#Gerenciar-pessoas)
-  - [CRUD Pessoa](#CRUD-Pessoa)
+- [Gerenciar pessoas](#Gerenciar-pessoas) 
+- [Gerenciar Usuários](#gerenciar-usu%C3%A1rios) 
+  - [Entrar no sistema](#gerenciar-usu%C3%A1rios)
+- [Gerenciar Cargos](#gerenciar-cargos)
 
 ## Descrição
+Todos os gerenciar, precisam ter as operações básicas de criação, visualização, edição e exclusão de que se referem. 
+### Geral
+Em todos os gerenciar, possuem 
 ### Gerenciar livros
-Uma das principais funções do aplicativo é o gerenciamento de quais livros estão na biblioteca, e para isso é necessário as operações básicas, criação, visualização, edição e exclusão. 
-As informações que necessitam ser salva dos livros são: 
-- Nome
-- ISBN
-- Autores
-- Localização
-- Tags
-
+Uma das principais funções do aplicativo é o gerenciamento de quais livros estão na biblioteca.
+ 
 #### Importar Dados Livros
   Sera necessário haver a possibilidade de importar dados vindos de uma planilha Excel.
 #### Exportar Dados Livros
@@ -56,3 +54,11 @@ As informações que necessitam ser salva dos livros são:
 
 ### Gerenciar Pessoas
 Ainda precisa ser melhor analisado
+
+### Gerenciar Usuários
+Os usuários são as pessoas que interagem com o sistema.
+#### Entrar no sistema
+Cada usuário possui um login e senha para entrar no sistema, para então poder ter outras interações.
+
+### Gerenciar cargos 
+Cada usuário possui um cargo, que define quais são as ações que ele pode fazer dentro do sistema, e cada cargo é basicamente a lista de permissões, e no sistema deverá ser possível o usuário criar, editar as permissões do cargo e excluir cargos (menos o cargo de administrador) 
