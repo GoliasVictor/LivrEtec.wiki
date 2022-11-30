@@ -39,6 +39,9 @@ Uma das principais funções do aplicativo é o gerenciamento de quais livros es
 #### Fazer Empréstimo 
   O aluno ou professor vai até a biblioteca, escolhe o livro que deseja, solicita para o funcionário da biblioteca e ele então registra o livro, a pessoa e quando deve ser devolvido, que por padrão será alguns dias apos a data de registro, e esse tempo está definido nas configurações. E o sistema registra isto.
  No momento do registro deve ser possível ver o histórico de empréstimo daquela pessoa que está pegando emprestado o livro.
+#### Prorrogar empréstimo
+Deverá ser possível o usuário poderá prorrogar a entrega de um ou vários livros de algum dia em especifico. 
+
 #### Fechar empréstimo
  Há dois casos de fechamento de empréstimo
 
