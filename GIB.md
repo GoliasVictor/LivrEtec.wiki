@@ -122,8 +122,7 @@ Estados possíveis:
 - Adicionando tag
 - Removendo tag
 
-## Tela Exportação e Importação Livro
-A ser documentada
+
 
 ## Tela Fazer Empréstimo
 Nesta tela é onde o [empréstimo é feito](#Fazer-Empr%C3%A9stimo), será possível adicionar uma pessoa ao empréstimo, definir o livro que será emprestado e sua data de devolução vem uma data calculada por padrão. E nesta tela devera ser mostrado um histórico resumido de todos, destacando pessoas que não devolveram sem justificativa .
@@ -190,5 +189,7 @@ Nas configurações sera onde o usuario ira gerenciar detalhes não muitos usuai
 ### Tela Gerenciar Usuarios 
 Nesta tela o usuario poderar fazer o [CRUD dos usuarios](#Gerenciar-Usuários). 
 ### Tela Gerenciar Cargos
-É onde o usuario ira poder fazer os [CRUD dos cargos](#Gerenciar-Cargos), alem de definir quais permissões cada cargo possui. E o sistema deverá deixar marcado que para um cargo possuir certa permissão, ele deve possuir tambem outras permissões, por exemplo, para ter permissão de fechar um emprestimo é nescessario a opção de visualiza-lo e edita-lo.
+É onde o usuário ira poder fazer os [CRUD dos cargos](#Gerenciar-Cargos), alem de definir quais permissões cada cargo possui. E o sistema deverá deixar marcado que para um cargo possuir certa permissão, ele deve possuir também outras permissões, por exemplo, para ter permissão de fechar um empréstimo é necessário a opção de visualiza-lo e edita-lo.
 
+### Tela Exportação e Importação Livro
+A ser documentada nesta tela, o usuário poderá fazer duas ações, ou importar livros, onde o usuário insere o arquivo no sistema, o sistema o avalia as informações dos livros e mostra quais livros serão importados, e então o usuário confirma ou cancela a importação. Ou pode também exportar os dados, escolhendo o tipo de arquivo deseja exportar, e então escolhendo o local onda deverá ser salvo e então salvo.
