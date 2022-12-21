@@ -6,6 +6,7 @@
 - Autores
 - Localização
 - Tags
+- Quantidade 
 
 ## Tag
 - Nome
