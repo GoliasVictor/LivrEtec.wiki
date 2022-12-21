@@ -22,12 +22,13 @@
 \* Apenas para alunos
 
 ## Empréstimo 
-- Aluno
+- Pessoa
 - Livro
 - Funcionário
 - Data do Empréstimo
 - Fim do Empréstimo Esperado
 - Data da Devolução
+- Fechado
 - Comentário
 - Atraso Justificado 
 - Explicação Atraso
