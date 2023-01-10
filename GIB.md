@@ -78,7 +78,7 @@ As telas estão disponíveis em https://www.figma.com/community/file/11760312997
 - [Fazer Empréstimo](#Fazer-Empréstimo) 
 - [Visualizar Todos Empréstimos](#Visualizar-Todos-Empréstimos)
 - [Gerenciar Empréstimo](#Visualizar-Empréstimo)
-- [Configurações](#Configurações)
+- [Tela Configurações](#tela-configurações)
 
 Agora  descrição de cada uma das telas, elas estão organizadas em, funcionalidade da tela, ações possíveis e estados possíveis.
 
